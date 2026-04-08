@@ -2,7 +2,7 @@ from pydantic_settings import BaseSettings
 
 
 class Settings(BaseSettings):
-    database_url: str = "postgresql://stockbot:stockbot@localhost:5432/stockbot"
+    database_url: str = "sqlite:///./stockbot.db"
     redis_url: str = "redis://localhost:6379/0"
     secret_key: str = "change-me-to-a-random-secret-key"
     jwt_algorithm: str = "HS256"
