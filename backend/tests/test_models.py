@@ -90,7 +90,7 @@ def test_watchlist_unique_constraint(db):
 
 def test_market_holiday_model(db):
     holiday = MarketHoliday(
-        holiday_date=date(2026, 1, 26),
+        holiday_date=date(2099, 1, 26),
         name="Republic Day",
         exchange="NSE",
     )
